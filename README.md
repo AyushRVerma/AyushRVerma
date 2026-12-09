@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="./assets/header-banner.svg" width="100%" alt="Ayush Raj Verma Banner" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Ayush Raj Verma Banner" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/AyushRVerma">
