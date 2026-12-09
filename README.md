@@ -73,7 +73,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,docker,ts,react,git,postman,azure,linux&perline=12" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,docker,git,postman,azure,linux&perline=10" alt="Tech Stack Icons" />
 
 <br/><br/>
 
