@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Ayush Raj Verma - Backend & Distributed Systems Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94A3B8" fill-opacity="0.18" />
+    </pattern>
+    <radialGradient id="glowLeft" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="260" rx="16" fill="url(#dotGrid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowLeft)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowRight)" />
+
+  <!-- Subtle architectural node graphic on the right -->
+  <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M920 75 L1015 55 L1095 110 L1035 185 L945 160 Z" />
+    <path d="M1015 55 L1035 185" />
+    <path d="M920 75 L1095 110" />
+    <circle cx="920" cy="75" r="4.5" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="1015" cy="55" r="4.5" fill="#7DD3FC" fill-opacity="0.55" />
+    <circle cx="1095" cy="110" r="5" fill="#38BDF8" fill-opacity="0.65" />
+    <circle cx="1035" cy="185" r="4.5" fill="#818CF8" fill-opacity="0.55" />
+    <circle cx="945" cy="160" r="4" fill="#38BDF8" fill-opacity="0.45" />
+  </g>
+
+  <!-- Subtle left node graphic -->
+  <g stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M95 190 L165 140 L125 65" />
+    <circle cx="95" cy="190" r="4" fill="#38BDF8" fill-opacity="0.45" />
+    <circle cx="165" cy="140" r="4" fill="#7DD3FC" fill-opacity="0.45" />
+    <circle cx="125" cy="65" r="4" fill="#818CF8" fill-opacity="0.45" />
+  </g>
+
+  <!-- Centered Title & Subtitle -->
+  <text x="600" y="118" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">
+    Ayush Raj Verma
+  </text>
+
+  <rect x="410" y="140" width="380" height="2" rx="1" fill="url(#accentGrad)" />
+
+  <text x="600" y="176" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="0.4">
+    Backend &amp; Distributed Systems Engineer
+  </text>
+
+  <text x="600" y="210" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.8">
+    VIT BHOPAL '27  •  EX-BACKEND INTERN @ GEONATIC  •  AZURE DATA CERTIFIED
+  </text>
+</svg>

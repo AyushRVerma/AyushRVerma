@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=210&section=header&text=Ayush%20Raj%20Verma&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Distributed%20Systems%20Engineer&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Ayush Raj Verma Banner" />
+<img src="./assets/header-banner.svg" width="100%" alt="Ayush Raj Verma Banner" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/AyushRVerma">
@@ -104,12 +104,15 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-streak-stats.herokuapp.com/?user=AyushRVerma&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=AyushRVerma&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AyushRVerma&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AyushRVerma&hide_border=true&ring=0284C7&fire=0284C7&currStreakLabel=0284C7" />
+    <img height="185em" src="https://github-readme-streak-stats.herokuapp.com/?user=AyushRVerma&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
 </div>
