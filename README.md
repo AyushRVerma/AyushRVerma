@@ -33,38 +33,39 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>⏱️ <a href="https://github.com/AyushRVerma/ChronosQ">ChronosQ</a></h4>
-      <p><strong>Persistent Distributed Job Scheduler</strong></p>
-      <p>Distributed task engine supporting priority queues, idempotency keys, cron/interval schedules, and RS256 OAuth 2.0 security. Prevents duplicate worker claims via PostgreSQL <code>FOR UPDATE SKIP LOCKED</code> and worker leases with exponential-backoff retries and dead-letter routing.</p>
-      <code>Java 21</code> · <code>Spring Boot</code> · <code>PostgreSQL</code> · <code>Testcontainers</code> · <code>Docker</code>
+    <td width="30%" valign="top">
+      <strong>⏱️ <a href="https://github.com/AyushRVerma/ChronosQ">ChronosQ</a></strong><br/>
+      <sub>Persistent Distributed Job Scheduler</sub><br/><br/>
+      <code>Java 21</code> <code>Spring Boot</code><br/>
+      <code>PostgreSQL</code> <code>Testcontainers</code> <code>Docker</code>
     </td>
-    <td width="50%" valign="top">
-      <h4>🔍 <a href="https://github.com/AyushRVerma/SearchSync">SearchSync</a></h4>
-      <p><strong>Near-Real-Time CDC Search Pipeline</strong></p>
-      <p>Streams PostgreSQL WAL changes asynchronously to Elasticsearch without dual-writing on the request path (<code>PostgreSQL → Debezium → Kafka → Elasticsearch</code>). Features faceted search, zero-downtime alias reindexing, and dead-letter topic replay.</p>
-      <code>Java 21</code> · <code>Spring Kafka</code> · <code>Debezium</code> · <code>Elasticsearch</code> · <code>Flyway</code>
+    <td valign="top">
+      Distributed background-task engine supporting priority queues, idempotency keys, cron/interval execution, and RS256 OAuth 2.0 security. Prevents duplicate worker claims via PostgreSQL <code>FOR UPDATE SKIP LOCKED</code> and worker leases, with exponential-backoff retries and dead-letter routing.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🎟️ <a href="https://github.com/AyushRVerma/EventHub">EventHub</a> (<a href="https://github.com/AyushRVerma/EventHub-Frontend">Frontend</a>)</h4>
-      <p><strong>High-Concurrency Event Ticketing Platform</strong></p>
-      <p>Multi-role ticketing backend with Keycloak RBAC, Redis Cache-Aside acceleration, Redis Token Bucket rate limiting, database pessimistic locking against overselling, and ZXing QR entry validation — paired with a React + TypeScript UI.</p>
-      <code>Java 21</code> · <code>Spring Boot</code> · <code>Redis</code> · <code>Keycloak</code> · <code>React</code> · <code>TypeScript</code>
+    <td width="30%" valign="top">
+      <strong>🎟️ <a href="https://github.com/AyushRVerma/EventHub">EventHub</a></strong><br/>
+      <sub>High-Concurrency Event Ticketing Engine</sub><br/><br/>
+      <code>Java 21</code> <code>Spring Boot</code><br/>
+      <code>PostgreSQL</code> <code>Redis</code> <code>Keycloak</code>
     </td>
-    <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/AyushRVerma/yubi-challenge-bond-pricing">Bond Pricing &amp; Analytics Engine</a></h4>
-      <p><strong>Fixed-Income Valuation Engine (Yubi Challenge)</strong></p>
-      <p>Dual-mode CLI &amp; Spring Boot REST engine implementing Par-to-Zero yield curve bootstrapping, 6 day-count conventions, <code>BigDecimal DECIMAL128</code> valuation, YTM/DV01/Convexity analytics, and primary-issuance demand clearing.</p>
-      <code>Java 21</code> · <code>Spring Boot</code> · <code>jqwik</code> · <code>JUnit 5</code> · <code>Docker</code>
+    <td valign="top">
+      Multi-role event ticketing &amp; venue validation backend secured with Spring Security OAuth 2.0 and Keycloak RBAC. Combines a Redis Cache-Aside layer, Redis Token Bucket rate limiting, database pessimistic locking against overselling, and ZXing QR-code validation.
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🔍 <a href="https://github.com/AyushRVerma/SearchSync">SearchSync</a></strong><br/>
+      <sub>Near-Real-Time CDC Search Pipeline</sub><br/><br/>
+      <code>Java 21</code> <code>Spring Kafka</code><br/>
+      <code>Debezium</code> <code>Elasticsearch</code> <code>Flyway</code>
+    </td>
+    <td valign="top">
+      Streams PostgreSQL WAL changes asynchronously to Elasticsearch without dual-writing on the request path (<code>PostgreSQL → Debezium → Kafka → Elasticsearch</code>). Supports faceted search, bulk indexing, zero-downtime alias reindexing, and dead-letter topic replay.
     </td>
   </tr>
 </table>
-
-<div align="center">
-  Also check out <a href="https://github.com/AyushRVerma/spring-boot-ShopSphere"><strong>ShopSphere</strong></a> — a Dockerized Spring Boot e-commerce microservices system (User, Product &amp; Order services).
-</div>
 
 ---
 
